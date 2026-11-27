@@ -13,6 +13,7 @@ def power_iter2(base, exp):
         exp//=2
     return result
 
+#divide and conquer
 def power_rec(base, exp): #재귀-O(logn)
     if exp == 1:
         return base
